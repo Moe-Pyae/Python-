@@ -5,7 +5,10 @@ class Fruit:
         self.weight = weight
 
     def display(self):
-        print(f"Fruit: {self.name}, Price: ${self.price}, Weight: {self.weight}kg")
+        print(f"Fruit: {self.name}")
+        print(f"Price: ${self.price}")
+        print(f"Weight: {self.weight}kg")
+        print("-------------------------")
 
 fruit1 = Fruit("Apple", 2.5, 0.3)
 fruit2 = Fruit("Watermeloon", 39, 50)
