@@ -55,7 +55,7 @@ def read_amount(prompt="Amount (MMK): "):
         except ValueError:
             print("! Numbers only (e.g. 3500).")
 
-def read_non_empty(prompt="Amount (MMK): "):
+def read_non_empty(prompt):
     while True:
         text = input(prompt).strip()
         if text:
